@@ -1,0 +1,24 @@
+# General
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build Outputs
+dist/
+build/
+coverage/
+
+# Mobile (Expo / React Native)
+.expo/
+web-build/
+android/app/build/
+android/build/
+android/.gradle/
+ios/Pods/
+ios/build/
